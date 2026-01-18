@@ -1,0 +1,83 @@
+# Dependencies
+node_modules/
+
+# Compiled output
+dist/
+unpackage/
+build/
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Log files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# OS generated files
+Thumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Uni-app specific
+uni_modules/.git
+
+# HBuilderX
+*.hbuilderx
+project.config.json
+project.tt.json
+project.qpy.json
+project.swan.json
+project.quickapp.json
+project.360.json
+project.lark.json
+project.dd.json
+project.wx.json
+project.taro.json
+project.ks.json
+project.huoshan.json
+project.qq.json
+project.uc.json
+project.baidu.json
+project.kwai.json
+project.miniprogram.json
+project.aliapp.json
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Build reports
+build-report.html
+bundle-report.html
+
+# Misc
+*.bak
+*.backup
+*.orig
+*.rej
+*.sublime-project
+*.sublime-workspace
